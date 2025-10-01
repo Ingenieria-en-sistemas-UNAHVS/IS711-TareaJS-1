@@ -1,8 +1,4 @@
 //Promesas encadenadas
-/*
-Escribe una función obtenerUsuario(id) que simule una llamada asíncrona con setTimeout y retorne una promesa que se resuelve con un objeto { id, nombre }. Encadena dos llamadas para obtener los nombres de dos usuarios diferentes y mostrar el mensaje: "Usuarios cargados: Juan y María"
-
-*/
 
 const usuarios = {
     1: { id: 1, nombre: 'Juan' },
@@ -23,7 +19,6 @@ function obtenerUsuario(id) {
         }, 1000);
     });
 }
-
 
 const [usuario1, usuario2] = await Promise.all([obtenerUsuario(1), obtenerUsuario(2)]); 
 
